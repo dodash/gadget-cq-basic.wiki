@@ -12,7 +12,6 @@ The purpose of this code is to provide an indicator that the gadget is trying to
 `</div>`
 ***
 
-***
 **Login Container:**
 This gadget provides a mechanism to do OAuth based authentication with ClearQuest, and this code is part of that logic. So again it is expected that the id of the elements is not changed but you are free to change the styling.
 `<div id="loginMessage" style="display: none;">`
@@ -26,11 +25,19 @@ This gadget provides a mechanism to do OAuth based authentication with ClearQues
 `</div>`
 ***
 
-***
 **Servers container:**
 This is a template used by the gadget to render a list of the available CQ servers that have OAuth friendship with Dashboards.
 `<div id="servers-container" style="display: none">`
 			`<label for="servers">__MSG_selectServer__</label> <select`
 				`name="servers" id="servers"></select>`
 		`</div>`
+
 ***
+
+**Databases container:**
+This is a template used by the gadget to render a list of the available CQ user databases that are available for access through the  dashboards
+`<div id="databases-container" style="display: none">`
+			`<label for="databases">__MSG_selectDatabase__</label> <select`
+				`name="databases" id="databases"></select>`
+			`<button onclick="choseDatabase()">__MSG_loadWorkspace__</button>`
+		`</div>`
