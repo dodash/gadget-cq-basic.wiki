@@ -1,8 +1,10 @@
-Welcome to the gadget-cq-basic wiki!
-The goal of this project is to quickly get you started with writing an OpenSocial gadget for [DevOps Dashboards](http://www.cccqcommunity.com/dashboard_beta.html). It contains the bolierplate code that you are most likey going to need to write any gadget for ClearQuest. Below is a description of the bolierplate code available in this project:
+# Welcome to the gadget-cq-basic wiki!
+## The goal of this gadget is to quickly get you started with writing an OpenSocial gadget for [DevOps Dashboards](http://www.cccqcommunity.com/dashboard_beta.html) that can let you work with ClearQuest (CQ) using OSLC API. It contains the bolierplate code that you are most likely going to need to write any gadget for ClearQuest. 
+This gadget provides the following basic functionality:
+1. OAuth based authentication with CQ: This gadget contains the necessary code that is required to let you login to CQ using OAuth. However, before you can login to CQ, you need to establish OAuth friendship of the DevOps Dashboards with CQ and to do that you need to add an OAuth friend entry for your CQ deployment in the Administration section of the DevOps Dashboards. Refer to section 7. OAuth Friends in [DevOps Dashboards](http://www.cccqcommunity.com/uploads/1/0/2/7/102707030/2.hcl_dashboard_administration.pdf) regarding the details on how to add an OAuth friend.
+
+Below is a description of the CQ specific code available in this project:
 In the gadget-cq-basic\app\index.html, you will find the below pieces of html:
-
-
 ***
 **Loading container:**
 The purpose of this code is to provide an indicator that the gadget is trying to load something. You are free to change the image (images/spinner.gif) whatever you want to use. You may also change the styling but it is expected that alteast id is not changes.
